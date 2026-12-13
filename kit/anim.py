@@ -78,7 +78,7 @@ def prepare(template, spec, dur, work, three=False):
 
 
 def hyperframes(*args):
-    return subprocess.run(['npx', '--yes', HYPERFRAMES, *map(str, args)], capture_output=True, text=True)
+    return subprocess.run([shutil.which('npx') or 'npx', '--yes', HYPERFRAMES, *map(str, args)], capture_output=True, text=True)
 
 
 def render(work, out):
