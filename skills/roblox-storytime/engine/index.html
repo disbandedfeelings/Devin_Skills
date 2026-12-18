@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>roblox-storytime</title>
+<style>
+  @font-face { font-family: 'Cap'; src: url('node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2') format('woff2'); font-weight: 800; }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  #stage { position: relative; width: 720px; height: 1280px; }
+  canvas { display: block; }
+  /* one spoken word at a time, centred at ~58 % of the frame height */
+  #cap {
+    position: absolute; left: 0; right: 0; top: 718px; text-align: center;
+    font: 800 46px/1 'Cap', sans-serif; color: #fff; letter-spacing: -0.2px;
+    -webkit-text-stroke: 5px #000; paint-order: stroke fill;
+    text-shadow: 0 3px 8px rgba(0,0,0,.75), 0 0 14px rgba(0,0,0,.35);
+  }
+  #flash { position: absolute; inset: 0; background: #fffdf2; opacity: 0; pointer-events: none; }
+  #fade { position: absolute; inset: 0; background: #000; opacity: 0; pointer-events: none; }
+  #hud { position: fixed; left: 730px; top: 10px; color: #aaa; font: 13px monospace; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "./node_modules/three/build/three.module.js",
+  "three/addons/": "./node_modules/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="stage"><div id="flash"></div><div id="fade"></div><div id="cap"></div></div>
+<div id="hud"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
