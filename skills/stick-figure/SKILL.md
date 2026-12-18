@@ -40,6 +40,15 @@ A reel is one folder:
 
 **Timing:** `audio/words_ref.json` is the voice the shots were timed against. When the voice changes but the words don't, `make.sh` warps the shots onto the new take, so a new recording needs no edits. If the script changes, delete `audio/words_ref.json` (the next take becomes the reference) and re-time `shots.js`.
 
+## The hook (first 3 seconds)
+Most viewers decide in under 2 seconds. In this style the hook is a "what if" about one named thing with a surprising answer ("What if pirate eye patches had nothing to do with missing eyes?").
+- **Say it by 0.0 s, in 12 words or fewer.** No greeting, no "so", no "did you know", no "in this video". The first word is already part of the idea.
+- **Name the specific thing.** "the Golden Gate Bridge", not "a famous bridge". A proper noun or a number stops the thumb; a category doesn't.
+- **Open a gap, don't close it.** The hook states something that sounds wrong, impossible or high-stakes and holds back the answer. Line 2 raises the stakes or adds a second strange fact; the answer comes no earlier than the payoff.
+- **Frame 1 is the hook in motion,** never an establishing shot or a title: the strangest image of the video (the striped bridge, the gold star falling) already moving, with its caption on screen. It must make sense muted: picture plus caption alone tell the viewer what's at stake.
+- **Write three hooks and keep the strongest.** Try a different angle each time (the twist as a question, the stakes as a statement, the wrong belief stated as fact). Show the user all three with your pick on top.
+- **Close the loop.** The last line answers the hook and, where it can, echoes its words, so a replay flows straight back into line 1.
+
 ## Steps
 1. **Script.** About 110 to 120 words for 38 to 40 seconds, one idea per sentence: a "what if" hook, the common belief, a turn on "But", examples that build, one shot that shows the mechanism, and a payoff that answers the hook. Show it to the user before animating.
 2. **Facts.** Check every claim with sources. Hedge theories ("scientists think").

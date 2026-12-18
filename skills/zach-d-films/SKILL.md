@@ -38,6 +38,15 @@ Needs ffmpeg, Node and Python 3.9+. It renders with WebGL in headless Chrome: ab
 | `src/textures.js`, `src/materials.js` | Canvas-made steel scratches, chain-mail rings, wood, fabric, skin, and the materials built on them. |
 | `src/main.js` | Renderer, sky, lighting, depth of field, bloom, grade, and `window.renderAt(t)`. |
 
+## The hook (first 3 seconds)
+Most viewers decide in under 2 seconds. In this style the hook puts the viewer in the danger ("If an arrow hit you while you wore medieval armour...") and frame 1 is the arrow already flying at them.
+- **Say it by 0.0 s, in 12 words or fewer.** No greeting, no "so", no "did you know", no "in this video". The first word is already part of the idea.
+- **Name the specific thing.** "the Golden Gate Bridge", not "a famous bridge". A proper noun or a number stops the thumb; a category doesn't.
+- **Open a gap, don't close it.** The hook states something that sounds wrong, impossible or high-stakes and holds back the answer. Line 2 raises the stakes or adds a second strange fact; the answer comes no earlier than the payoff.
+- **Frame 1 is the hook in motion,** never an establishing shot or a title: the strangest image of the video (the striped bridge, the gold star falling) already moving, with its caption on screen. It must make sense muted: picture plus caption alone tell the viewer what's at stake.
+- **Write three hooks and keep the strongest.** Try a different angle each time (the twist as a question, the stakes as a statement, the wrong belief stated as fact). Show the user all three with your pick on top.
+- **Close the loop.** The last line answers the hook and, where it can, echoes its words, so a replay flows straight back into line 1.
+
 ## Steps
 1. **Script.** Use the user's script, or draft one in the format: "If you…" hook, "some people think…", a "But" twist, examples that build, the mechanism, a payoff that answers the hook. About 2.5 words a second (70 to 90 words for 30 s). Check the facts.
 2. **Project.** Copy the engine to a new folder (`<project>` must not exist yet) and link the shared packages:
